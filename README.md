@@ -1,4 +1,5 @@
 ## Hi there 👋
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/afc00470-2640-4658-9a45-d3f9462303ed" />
 
 <i class="fi fi-brands-instagram"></i>
  <img align="center" alt="git" height="60" width="60" src="https://worldvectorlogo.com/api/v1/logos/:slug">
