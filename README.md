@@ -1,7 +1,5 @@
 ## Hi there 👋
-curl -L 'https://worldvectorlogo.com/api/v1/logos/:slug' \
--H 'Accept: application/json' \
--H 'Authorization: Bearer <token>'
+ <img align="center" alt="git" height="30" width="40" src="https://worldvectorlogo.com/api/v1/logos/:slug">
 
 
 
