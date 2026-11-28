@@ -1,6 +1,6 @@
 ## Hi there 👋
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/afc00470-2640-4658-9a45-d3f9462303ed" />
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/61e830a2-a3c6-4f74-96ab-4a8dc5b935d8" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/afc00470-2640-4658-9a45-d3f9462303ed" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/61e830a2-a3c6-4f74-96ab-4a8dc5b935d8" />
 
 https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzdwOW9ieWVqcm9ibGx5emRzengwNG5mYWxuNWk3ajZsM2dqOGd5dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8RGjrot0ymGeMZJ9pM/giphy.gif
 <!--
