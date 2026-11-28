@@ -2,6 +2,9 @@
 curl -L 'https://worldvectorlogo.com/api/v1/logos/:slug' \
 -H 'Accept: application/json' \
 -H 'Authorization: Bearer <token>'
+
+
+
 <!--
 **profdiogokaua/profdiogokaua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
