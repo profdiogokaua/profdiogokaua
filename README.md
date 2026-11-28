@@ -1,5 +1,5 @@
 ## Hi there 👋
- <img align="center" alt="git" height="30" width="40" src="https://worldvectorlogo.com/api/v1/logos/:slug">
+ <img align="center" alt="git" height="60" width="60" src="https://worldvectorlogo.com/api/v1/logos/:slug">
 
 
 
