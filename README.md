@@ -3,6 +3,7 @@
 <code><iframe src="https://giphy.com/embed/okfvUCpgArv3y" width="480" height="437" style="" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/funny-happy-excited-okfvUCpgArv3y">via GIPHY</a></p></code>
 
 <img src="https://giphy.com" width="480" alt="Christmas Love GIF" />
+<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/9f79c8a7-a604-46cb-ab06-4803ecb6f88f" />
 
 
 <div style="width:100%;height:0;padding-bottom:100%;position:relative;"><iframe src="https://giphy.com/embed/8RGjrot0ymGeMZJ9pM" width="100%" height="100%" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div><p><a href="https://giphy.com/gifs/applemusic-christmas-holiday-apple-8RGjrot0ymGeMZJ9pM">via GIPHY</a></p>
